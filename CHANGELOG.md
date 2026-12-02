@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.9.1](https://github.com/VeryGoodOpenSource/formz/compare/v0.9.0...v0.9.1) (2026-12-02)
+
+
+### Features
+
+* upgrade to Dart 3.14.0 ([#180](https://github.com/VeryGoodOpenSource/formz/issues/180)) ([a4d9ac8](https://github.com/VeryGoodOpenSource/formz/commit/a4d9ac80a333db7203bce2405448092080aabe6e)), closes [#177](https://github.com/VeryGoodOpenSource/formz/issues/177)
+* upgrade very_good_analysis to ^11.1.0 ([#182](https://github.com/VeryGoodOpenSource/formz/issues/182)) ([5859427](https://github.com/VeryGoodOpenSource/formz/commit/58594270da0f4d5d0977b42a3431898fbe7a3949)), closes [#179](https://github.com/VeryGoodOpenSource/formz/issues/179)
+
+
+### Miscellaneous Chores
+
+* add unicoder.yaml with VGV preset ([#168](https://github.com/VeryGoodOpenSource/formz/issues/168)) ([a3e92cc](https://github.com/VeryGoodOpenSource/formz/commit/a3e92cc4d4820293928f04f8562be2a6b49bf7cb))
+* bump unicoder.yaml to Flutter 3.50 and add migration instructions to AGENTS.md ([#181](https://github.com/VeryGoodOpenSource/formz/issues/181)) ([6928095](https://github.com/VeryGoodOpenSource/formz/commit/6928095b8dc8aec8e000683d58da718ef19c372e))
+
 ## [0.9.0](https://github.com/VeryGoodOpenSource/formz/compare/v0.8.1...v0.9.0) (2026-09-14)
 
 
